@@ -1,14 +1,9 @@
 import { galleryConfig } from '@museumwnf/viewer-layout/dxa'
+import { legacyPaths } from './legacyPaths.js'
 
 // The whole declaration of this website: a DXA gallery, whose pages, shell,
 // menu and legacy redirects are the family's (`galleryConfig`,
 // @museumwnf/viewer-layout/dxa). What is this gallery's own is below.
-
-
-// The projects whose item sheets still carry legacy's Explore-partner notice.
-export const noticeProjects = [
-  '928f5e0d-53e3-5f53-b9c2-5af389c30dd4', // Explore Islamic Art Collections
-]
 
 // This website's own chrome files (inventory-app#2233, D7): the logo, the
 // banners, the sibling-gallery tiles and the backgrounds, imported from the
@@ -33,11 +28,12 @@ export default galleryConfig({
   // together, and with the domain.
   origin: 'https://museumwithnofrontiers.github.io/amulets',
 
-  noticeProjects,
-
   // The credits page's body.
   creditsBody: 'amulets.credits.body',
 
   // This website's own chrome files, above.
   chrome,
+
+  // The old addresses of the legacy site (src/legacyPaths.js).
+  legacyPaths,
 })
