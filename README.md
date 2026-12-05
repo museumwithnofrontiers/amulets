@@ -25,7 +25,7 @@ Nothing in this repository holds a token.
 
 | Path | Contents |
 | --- | --- |
-| `src/dataset.config.js` | this gallery's own values: its package, name and address, the colour of each source project's chip, the projects whose sheets carry the Explore-partner notice, its credits text |
+| `src/dataset.config.js` | this gallery's own values: its package, name and address, the colour of each source project's chip, its credits text |
 | `src/main.js` | the entry point: the engine, the shared and own texts, the stylesheets |
 | `theme/` | the visual identity: `tokens.css` (the palette, and anything that differs from the family's theme), `overrides.css` (the escape hatch), `assets/` |
 | `locales/` | this gallery's own texts |
