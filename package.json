@@ -14,7 +14,7 @@
     "namespace": "amulets"
   },
   "dependencies": {
-    "@museumwnf/amulets-data": "^1.0.45",
+    "@museumwnf/amulets-data": "^1.0.46",
     "@museumwnf/viewer-core": "^2.32.0",
     "@museumwnf/viewer-i18n": "^7.0.0",
     "@museumwnf/viewer-layout": "^3.94.0",
